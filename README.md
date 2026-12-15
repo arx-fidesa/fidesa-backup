@@ -21,7 +21,7 @@ The project is under active development. File formats are not yet stable (see [P
 
 ## Editions
 
-The repository contains the **Free** application (`src/apps/free`) and a command-line tool (`src/apps/cli`). Planned Pro features are described in the internal notes in [docs/](docs/). Examples are scheduling, retention, multiple profiles, network protocols and restic integration. None of these are implemented.
+The project provides a Free desktop application and a command-line tool.
 
 ## Limitations
 
@@ -35,7 +35,7 @@ The repository contains the **Free** application (`src/apps/free`) and a command
 
 - C++ with Qt 6 (Widgets, SQL/SQLite)
 - SQLCipher, libsodium, zstd (via vcpkg)
-- MSBuild / Visual Studio solution: [src/FidesaBackup.slnx](src/FidesaBackup.slnx)
+- MSBuild / Visual Studio
 
 ## Requirements
 
@@ -43,7 +43,7 @@ Windows, x64. The project files target the MSVC v143 toolset, Windows SDK 10.0 a
 
 ## Building
 
-See [docs/build.md](docs/build.md) for build instructions.
+Build instructions are not included in this repository.
 
 ## Project status
 
@@ -51,8 +51,7 @@ Pre-release. The catalog schema is still in development, and older development r
 
 ## Documentation
 
-- [Backup catalog and recovery](docs/backup-catalog.md)
-- [Build instructions](docs/build.md)
+- [Changelog](CHANGELOG.md)
 
 ## License
 
