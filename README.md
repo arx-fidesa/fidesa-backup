@@ -2,6 +2,8 @@
 
 Fidesa Backup is a Windows desktop application for backing up folders to a local or network-mounted directory. It stores each backup as a snapshot with a searchable catalog, so you can browse past backups, restore files, and check that the stored data is still intact.
 
+![Fidesa Backup main window](docs/images/main-window.png)
+
 The project is under active development. File formats are not yet stable (see [Project status](#project-status)).
 
 ## Key features
